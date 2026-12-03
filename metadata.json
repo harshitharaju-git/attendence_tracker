@@ -1,0 +1,6 @@
+{
+  "name": "Attend75 — Student Attendance Tracker",
+  "description": "A clean, responsive student attendance tracker with 75% threshold analytics, one-click attendance logging, and automatic localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
